@@ -15,8 +15,10 @@ public class App {
         System.out.println(bean1.getMessage());
 
         Cat catbean = (Cat) applicationContext.getBean("cat");
+        System.out.println(catbean.getMessage());
 
         Cat catbean1 = (Cat) applicationContext.getBean("cat");
+        System.out.println(catbean1.getMessage());
 
         System.out.println(bean == bean1);
         System.out.println(catbean == catbean1);
